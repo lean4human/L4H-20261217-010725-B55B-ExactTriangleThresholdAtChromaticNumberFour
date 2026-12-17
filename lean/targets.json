@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010725-B55B-ExactTriangleThresholdAtChromaticNumberFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "1e20b2ba1ec1e766e52ac0dfe72aa82940f1c156441a15638eb5b8d0ae38ddbb",
+      "source": {
+        "revision": "426ee970883f952552a043341c33b3ba8a6482a1",
+        "path": "README.md",
+        "sha256": "6ee415becef8d666622caf014edce22820f448a003ebf1fe7065d6030dc6ba89",
+        "authors": [
+          "Kenta Kitamura"
+        ],
+        "locator": "Kitamura, Erdős problem 1011 in Lean, README, Contribution 2, lines 23–33 and 74–102, and the standalone formal_target_r4 declaration. Ren et al., version 1, Theorem 1.5 and version 2, Theorem 1.4.",
+        "prior_credit": "Ren, Wang, Wang, and Yang proved the large-order formula and supplied extremizers. Kitamura proved the all-order threshold, with the empty range through order ten and the exception at order eleven."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative order $n$, the exact threshold is\n$$f_4(n)=\n\\begin{cases}\n0, & 0\\le n\\le 10,\\\\\n21, & n=11,\\\\\n\\left\\lfloor\\frac{(n-3)^2}{4}\\right\\rfloor+6, & n\\ge 12.\n\\end{cases}$$\nThe last branch is the formula of Ren, Wang, Wang, and Yang for $n\\ge 150$ in version 1 of their preprint and for $n\\ge 90$ in version 2. Kitamura gives the stated formula for all orders.",
+          "title": "Exact triangle-forcing threshold at chromatic number at least four",
+          "value": "Give the exact threshold in the empty range, at the first admissible order, and for every larger order in one target."
+        },
+        "zh": {
+          "statement": "对每个非负整数阶数 $n$，精确阈值为\n$$f_4(n)=\n\\begin{cases}\n0, & 0\\le n\\le 10,\\\\\n21, & n=11,\\\\\n\\left\\lfloor\\frac{(n-3)^2}{4}\\right\\rfloor+6, & n\\ge 12.\n\\end{cases}$$\nRen、Wang、Wang 和 Yang 在预印本第 1 版证明最后一段公式适用于 $n\\ge 150$，第 2 版将范围扩大到 $n\\ge 90$。Kitamura 给出覆盖所有阶数的上述公式。",
+          "title": "色数至少为四时所有阶数的精确三角形阈值",
+          "value": "在同一命题中给出空类范围、首个可行阶数和其后每个阶数的精确阈值。"
+        }
+      }
+    }
+  }
 }
